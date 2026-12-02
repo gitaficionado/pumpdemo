@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="initical update to css" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Initial update to site" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -132,7 +132,8 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="initical update" />
-    <option name="LAST_COMMIT_MESSAGE" value="initical update" />
+    <MESSAGE value="Initial update to site" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial update to site" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
