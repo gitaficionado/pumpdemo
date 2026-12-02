@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="banner change">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="banner update on professional-learning.html">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/professional-learning.html" beforeDir="false" afterPath="$PROJECT_DIR$/professional-learning.html" afterDir="false" />
     </list>
@@ -139,7 +139,8 @@
     <MESSAGE value="Changed 2027 pd banner" />
     <MESSAGE value="phone number" />
     <MESSAGE value="banner change" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner change" />
+    <MESSAGE value="banner update on professional-learning.html" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner update on professional-learning.html" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
