@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="f4befd2a-d1ae-46f7-8be0-ea26b3fa7bc0" name="pump">
+        <fileTransfer rootFolder="/home/leo" accessType="SFTP" host="pumpcs.mu.edu" port="22" sshConfigId="945deaec-8610-4044-893a-9c21655ef76a" sshConfig="leo@pumpcs.mu.edu:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
