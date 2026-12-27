@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events &amp; Workshops | PUMP-CS Project • Marquette University</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Paste your standard PUMP-CS <header> / navigation here -->
+
+<main id="main">
+    <section class="page-hero">
+        <div class="wrap">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <ol>
+                    <li><a href="index.html">Home</a></li>
+                    <li aria-current="page">Events</li>
+                </ol>
+            </nav>
+            <p class="eyebrow">Wisconsin's K–12 CS Educator Community</p>
+            <h1>Meet leaders, share ideas, and build together.</h1>
+            <p class="lede">From our August Summer Conference in Appleton to school-year Virtual PLCs, explore upcoming hands-on workshops across the state.</p></p>
+        </div>
+    </section>
+
+    <section id="events" class="band" aria-labelledby="eventsTitle">
+        <div class="wrap">
+            <!-- Featured Flagship Event Spotlight (Populated from events.json[0]) -->
+            <div id="featuredSpotlight" aria-live="polite"></div>
+
+            <div class="section-head">
+                <p class="eyebrow">2027–2028 Calendar</p>
+                <h2 id="eventsTitle">Upcoming Workshops &amp; PLCs</h2>
+            </div>
+
+            <!-- Material Filter Chips -->
+            <div class="filter-bar" role="group" aria-label="Filter events by project">
+                <button class="filter-chip active" data-filter="all">All Projects</button>
+                <button class="filter-chip" data-filter="pump-cs">PUMP-CS Summer PD</button>
+                <button class="filter-chip" data-filter="project-maat">Webinar</button>
+                <button class="filter-chip" data-filter="project-future">Conference</button>
+            </div>
+
+            <!-- TechTO-Style Horizontal Event Rows -->
+            <div id="eventsContainer" class="events-list" aria-live="polite">
+                <p>Loading upcoming events...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TechTO-Style Community CTA Band -->
+
+    <section class="gold-band" aria-labelledby="communityCtaTitle">
+        <div class="wrap" style="display:flex; flex-wrap:wrap; gap:20px; align-items:center; justify-content:space-between;">
+            <div style="max-width:60ch;">
+                <p class="eyebrow">Stay Connected</p>
+                <h2 id="communityCtaTitle">Want updates on new Wisconsin CS &amp; AI workshops?</h2>
+                <p style="margin-top:6px;">Reach out to our Marquette team to join the PUMP-CS mailing list or request a workshop for your CESA or school district.</p>
+            </div>
+            <a class="md-btn-filled" href="contact.html">
+                <span>Contact the PUMP-CS Team</span>
+                <span aria-hidden="true">&rarr;</span>
+            </a>
+        </div>
+    </section>
+</main>
+
+
+<!-- Paste your updated PUMP-CS <footer> here -->
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const spotlight = document.getElementById('featuredSpotlight');
+        const container = document.getElementById('eventsContainer');
+        const chips = document.querySelectorAll('.filter-chip');
+        let allEvents = [];
+
+        const icons = {
+            calendar: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 4h-1V2h-2v2H8V2H6v2H5c-1.11 0-1.99.9-1.99 2L3 20a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 16H5V10h14v10zm0-12H5V6h14v2z"/></svg>',
+            clock: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/></svg>',
+            location: '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>',
+            addCal: '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.11 0-1.99.9-1.99 2L3 19a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11zm-7-2h2v-3h3v-2h-3V9h-2v3H9v2h3v3z"/></svg>'
+        };
+
+        function downloadICS(eventObj) {
+            if (!eventObj.startIso || !eventObj.endIso) return;
+            const nowStamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+            const cleanDesc = eventObj.description.replace(/\n/g, '\\n');
+            const fullUrl = eventObj.linkUrl.startsWith('http')
+                ? eventObj.linkUrl
+                : `${window.location.origin}/${eventObj.linkUrl}`;
+
+            const icsLines = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Marquette University//PUMP-CS Events//EN',
+                'CALSCALE:GREGORIAN',
+                'BEGIN:VEVENT',
+                `UID:${eventObj.id}@pumpcs.mu.edu`,
+                `DTSTAMP:${nowStamp}`,
+                `DTSTART;TZID=America/Chicago:${eventObj.startIso}`,
+                `DTEND;TZID=America/Chicago:${eventObj.endIso}`,
+                `SUMMARY:${eventObj.title} (${eventObj.project})`,
+                `DESCRIPTION:${cleanDesc}\\n\\nMore info: ${fullUrl}`,
+                `LOCATION:${eventObj.location}`,
+                `URL:${fullUrl}`,
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ];
+
+            const blob = new Blob([icsLines.join('\r\n')], { type: 'text/calendar;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = `${eventObj.id}.ics`;
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(link.href);
+        }
+
+        function renderSpotlight(featured) {
+            if (!featured || !spotlight) return;
+            const isExternal = featured.linkUrl.startsWith('http');
+            const externalAttrs = isExternal ? ' target="_blank" rel="noopener"' : '';
+
+            spotlight.innerHTML = `
+          <article class="featured-event">
+            <div>
+              <span class="featured-badge">Flagship Event • ${featured.project}</span>
+              <h2>${featured.title}</h2>
+              <p>${featured.description}</p>
+            </div>
+            <div class="featured-meta-box">
+              <ul class="featured-meta-list">
+                <li>${icons.calendar}<span>${featured.date}</span></li>
+                <li>${icons.clock}<span>${featured.time}</span></li>
+                <li>${icons.location}<span>${featured.location}</span></li>
+              </ul>
+              <a class="btn btn-gold" href="${featured.linkUrl}"${externalAttrs} style="justify-self:start;">
+                ${featured.linkText} &rarr;
+              </a>
+            </div>
+          </article>
+        `;
+        }
+
+        function renderEvents(filterTag) {
+            const filtered = filterTag === 'all'
+                ? allEvents
+                : allEvents.filter(ev => ev.projectTag === filterTag);
+
+            if (filtered.length === 0) {
+                container.innerHTML = '<p>No upcoming events scheduled for this project yet. Check back soon!</p>';
+                return;
+            }
+
+            container.innerHTML = filtered.map(ev => {
+                const isExternal = ev.linkUrl.startsWith('http');
+                const externalAttrs = isExternal ? ' target="_blank" rel="noopener"' : '';
+                const calendarBtn = (ev.startIso && ev.endIso)
+                    ? `<button type="button" class="ics-btn" data-id="${ev.id}" aria-label="Add ${ev.title} to calendar">${icons.addCal} Add to Calendar</button>`
+                    : '';
+
+                return `
+            <article class="event-row">
+              <div class="event-date-col">
+                <span class="event-date-main">${ev.date}</span>
+                <span class="event-time-sub">${ev.time}</span>
+              </div>
+              <div class="event-info-col">
+                <span class="project-badge" data-project="${ev.projectTag}">${ev.project}</span>
+                <h3>${ev.title}</h3>
+                <div class="event-location-line">${icons.location}<span>${ev.location}</span></div>
+                <p class="event-desc">${ev.description}</p>
+              </div>
+              <div class="event-actions-col">
+                <a class="event-action" href="${ev.linkUrl}"${externalAttrs}>
+                  ${ev.linkText} &rarr;
+                </a>
+                ${calendarBtn}
+              </div>
+            </article>
+          `;
+            }).join('');
+
+            container.querySelectorAll('.ics-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetEvent = allEvents.find(e => e.id === btn.dataset.id);
+                    if (targetEvent) downloadICS(targetEvent);
+                });
+            });
+        }
+
+        fetch('events.json')
+            .then(response => {
+                if (!response.ok) throw new Error('Failed to fetch events.json');
+                return response.json();
+            })
+            .then(data => {
+                allEvents = data;
+                renderSpotlight(allEvents[0]);
+                renderEvents('all');
+            })
+            .catch(error => {
+                console.error('Error loading events:', error);
+                container.innerHTML = '<p>Unable to load events right now. Please try refreshing the page.</p>';
+            });
+
+        chips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                chips.forEach(c => c.classList.remove('active'));
+                chip.classList.add('active');
+                renderEvents(chip.dataset.filter);
+            });
+        });
+    });
+</script>
+</body>
+</html>
