@@ -502,3 +502,286 @@ footer .fine { grid-column: 1 / -1; border-top: 1px solid rgba(255,255,255,.15);
   .slide figcaption { padding: 34px 14px 12px; }
   .slide figcaption span { font-size: .88rem; }
 }
+
+/* ===== TechTO-Inspired Events & Workshops Layout ===== */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.filter-chip {
+  appearance: none;
+  border: 1px solid var(--outline);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step--1);
+  font-weight: 600;
+  min-height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-chip:hover {
+  background: var(--surface-2);
+  border-color: var(--mu-blue);
+}
+
+.filter-chip.active {
+  background: var(--mu-blue);
+  color: var(--on-dark);
+  border-color: var(--mu-blue);
+}
+
+/* Featured Flagship Event Card (TechTO Spotlight Style) */
+.featured-event {
+  background: var(--binary) var(--mu-navy);
+  color: var(--on-dark);
+  border-radius: 18px;
+  border-bottom: 6px solid var(--gold);
+  padding: clamp(24px, 4vw, 40px);
+  margin-bottom: 32px;
+  display: grid;
+  gap: 24px;
+  box-shadow: 0 14px 30px rgba(0, 26, 51, 0.18);
+}
+
+@media (min-width: 860px) {
+  .featured-event {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+.featured-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: var(--gold);
+  color: var(--mu-blue);
+  padding: 4px 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.featured-event h2 {
+  color: var(--on-dark);
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+  margin-bottom: 12px;
+}
+
+.featured-event p {
+  color: var(--on-dark-2);
+  font-size: 1.05rem;
+  max-width: 60ch;
+}
+
+.featured-meta-box {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 14px;
+  padding: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.featured-meta-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--on-dark);
+}
+
+.featured-meta-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.featured-meta-list svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--gold);
+  flex-shrink: 0;
+}
+
+/* TechTO-Style Horizontal Event Rows */
+.events-list {
+  display: grid;
+  gap: 14px;
+}
+
+.event-row {
+  background: var(--surface);
+  border: 1px solid var(--outline-soft);
+  border-left: 5px solid var(--mu-blue);
+  border-radius: 14px;
+  padding: 20px 24px;
+  display: grid;
+  gap: 18px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.event-row:hover {
+  transform: translateY(-2px);
+  border-color: var(--royal);
+  box-shadow: 0 6px 18px rgba(0, 30, 60, 0.09);
+}
+
+@media (min-width: 880px) {
+  .event-row {
+    grid-template-columns: 190px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+.event-date-col {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.event-date-main {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.1rem;
+  color: var(--mu-blue);
+  line-height: 1.2;
+}
+
+.event-time-sub {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-2);
+}
+
+.project-badge {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  background: var(--primary-container);
+  color: var(--mu-blue);
+}
+
+.project-badge[data-project="project-maat"] {
+  background: var(--gold-tint);
+  color: var(--mu-blue);
+}
+
+.project-badge[data-project="project-future"] {
+  background: var(--surface-2);
+  color: var(--royal);
+}
+
+.event-info-col h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.event-location-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+
+.event-location-line svg {
+  width: 16px;
+  height: 16px;
+  fill: var(--royal);
+  flex-shrink: 0;
+}
+
+.event-desc {
+  font-size: 0.96rem;
+  color: var(--ink);
+  max-width: 64ch;
+}
+
+.event-actions-col {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (min-width: 880px) {
+  .event-actions-col {
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 175px;
+  }
+}
+
+.event-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 18px;
+  border-radius: 21px;
+  background: var(--mu-blue);
+  color: var(--on-dark);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease;
+}
+
+.event-action:hover {
+  background: var(--royal);
+  color: var(--on-dark);
+}
+
+.ics-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 16px;
+  border-radius: 20px;
+  background: var(--surface);
+  color: var(--mu-blue);
+  border: 1px solid var(--outline);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ics-btn:hover {
+  background: var(--primary-container);
+  border-color: var(--mu-blue);
+}
+
+.ics-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}

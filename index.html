@@ -57,6 +57,27 @@
             <li><a href="research.html#funders">Funders</a></li>
           </ul>
         </li>
+        <li>
+          <button class="nav-btn" type="button" aria-expanded="false" aria-controls="m-events" data-nav="events">
+            <span>Professional Learning</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+          </button>
+          <ul class="submenu" id="m-events" hidden>
+            <li>
+              <a href="professional-learning.html">
+                Summer Conference
+                <small>August 2027 • Appleton, WI</small>
+              </a>
+            </li>
+            <li>
+              <a href="events.html">
+                Events &amp; Workshops Calendar
+                <small>Upcoming PLCs &amp; trainings</small>
+              </a>
+            </li>
+          </ul>
+        </li>
+
         <li><a class="cta-btn" href="contact.html" data-nav="contact">Contact</a></li>
       </ul>
     </nav>
@@ -250,6 +271,21 @@
   </div>
 </div>
 
+<section id="next-event" class="band" aria-labelledby="nextEventTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Next up on the calendar</p>
+      <h2 id="nextEventTitle">Upcoming workshops &amp; conferences</h2>
+    </div>
+    <div id="nextEventPreview" class="callouts" aria-live="polite">
+      <div class="callout">
+        <p>Loading next scheduled event...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 <footer class="on-dark">
   <div class="wrap">
     <div>
@@ -283,5 +319,52 @@
 </footer>
 
 <script src="js/main.js" defer></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const previewBox = document.getElementById('nextEventPreview');
+    if (!previewBox) return;
+
+    fetch('events.json')
+            .then(res => {
+              if (!res.ok) throw new Error('Could not load events.json');
+              return res.json();
+            })
+            .then(events => {
+              if (!events || events.length === 0) {
+                previewBox.innerHTML = `
+                <div class="callout">
+                  <h3>Stay Tuned for 2027–2028 Dates</h3>
+                  <p>New workshops and Virtual PLCs will be posted soon. <a href="events.html">View the events calendar &rarr;</a></p>
+                </div>`;
+                return;
+              }
+
+              const next = events[0]; // Pulls your top featured event from events.json
+              previewBox.innerHTML = `
+              <div class="callout">
+                <p class="eyebrow" style="margin-bottom: 0.35rem;">${next.project}</p>
+                <h3>${next.title}</h3>
+                <p><b>When:</b> ${next.date} • ${next.time}<br><b>Where:</b> ${next.location}</p>
+                <p>${next.description}</p>
+                <p style="margin-top: 0.75rem;">
+                  <a href="${next.linkUrl}"><b>${next.linkText} &rarr;</b></a> &nbsp;|&nbsp; <a href="events.html">See all upcoming events</a>
+                </p>
+              </div>
+            `;
+            })
+            .catch(() => {
+              // Clean fallback if events.json isn't reachable
+              previewBox.innerHTML = `
+              <div class="callout">
+                <h3>August 2027 Summer Conference • Appleton, WI</h3>
+                <p>Join Wisconsin K–12 educators for hands-on CS and AI workshops. <a href="events.html">View all upcoming events &rarr;</a></p>
+              </div>`;
+            });
+  });
+</script>
+
+
+
+
 </body>
 </html>
