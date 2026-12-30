@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Changing nav for events">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Updating summer pd sessions.">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/professional-learning.html" beforeDir="false" afterPath="$PROJECT_DIR$/professional-learning.html" afterDir="false" />
     </list>
@@ -157,7 +157,8 @@
     <MESSAGE value="Hide PD nav" />
     <MESSAGE value="Changed contact page" />
     <MESSAGE value="Changing nav for events" />
-    <option name="LAST_COMMIT_MESSAGE" value="Changing nav for events" />
+    <MESSAGE value="Updating summer pd sessions." />
+    <option name="LAST_COMMIT_MESSAGE" value="Updating summer pd sessions." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
