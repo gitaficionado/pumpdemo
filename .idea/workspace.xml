@@ -4,8 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Partners update.">
-      <change beforePath="$PROJECT_DIR$/team.html" beforeDir="false" afterPath="$PROJECT_DIR$/team.html" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Team navigation update.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elementary-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/elementary-school.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/high-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/high-school.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/middle-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/middle-school.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -160,7 +163,8 @@
     <MESSAGE value="Updating summer PD page" />
     <MESSAGE value="history mods" />
     <MESSAGE value="Partners update." />
-    <option name="LAST_COMMIT_MESSAGE" value="Partners update." />
+    <MESSAGE value="Team navigation update." />
+    <option name="LAST_COMMIT_MESSAGE" value="Team navigation update." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
