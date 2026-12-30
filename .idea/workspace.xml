@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Research navigation update.">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Byrlow navigation update.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/brylow.html" beforeDir="false" afterPath="$PROJECT_DIR$/brylow.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -138,7 +139,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Initial update to site" />
     <MESSAGE value="Changed 2027 pd banner" />
     <MESSAGE value="phone number" />
     <MESSAGE value="banner change" />
@@ -163,7 +163,8 @@
     <MESSAGE value="school navigation update." />
     <MESSAGE value="Modded middle school navigation update." />
     <MESSAGE value="Research navigation update." />
-    <option name="LAST_COMMIT_MESSAGE" value="Research navigation update." />
+    <MESSAGE value="Byrlow navigation update." />
+    <option name="LAST_COMMIT_MESSAGE" value="Byrlow navigation update." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
