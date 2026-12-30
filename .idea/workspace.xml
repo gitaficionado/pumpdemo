@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="history mods">
-      <change beforePath="$PROJECT_DIR$/partners.html" beforeDir="false" afterPath="$PROJECT_DIR$/partners.html" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Partners update.">
+      <change beforePath="$PROJECT_DIR$/team.html" beforeDir="false" afterPath="$PROJECT_DIR$/team.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -159,7 +159,8 @@
     <MESSAGE value="Updating summer pd sessions." />
     <MESSAGE value="Updating summer PD page" />
     <MESSAGE value="history mods" />
-    <option name="LAST_COMMIT_MESSAGE" value="history mods" />
+    <MESSAGE value="Partners update." />
+    <option name="LAST_COMMIT_MESSAGE" value="Partners update." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
