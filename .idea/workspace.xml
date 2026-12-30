@@ -4,11 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Girls Who Code addition">
-      <change beforePath="$PROJECT_DIR$/.idea/deployment.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/deployment.xml" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Changed banner">
       <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_rebase__Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/elementary-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/elementary-school.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/high-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/high-school.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/history.html" beforeDir="false" afterPath="$PROJECT_DIR$/history.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -128,7 +129,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="origin/main" />
+                        <option value="main" />
                       </list>
                     </value>
                   </entry>
@@ -152,7 +153,8 @@
     <MESSAGE value="ps baanner mod" />
     <MESSAGE value="event page dev" />
     <MESSAGE value="Girls Who Code addition" />
-    <option name="LAST_COMMIT_MESSAGE" value="Girls Who Code addition" />
+    <MESSAGE value="Changed banner" />
+    <option name="LAST_COMMIT_MESSAGE" value="Changed banner" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
