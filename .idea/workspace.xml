@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Changes to contact page">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Events page change">
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -152,7 +152,8 @@
     <MESSAGE value="Changed banner" />
     <MESSAGE value="Changes to banner on history page." />
     <MESSAGE value="Changes to contact page" />
-    <option name="LAST_COMMIT_MESSAGE" value="Changes to contact page" />
+    <MESSAGE value="Events page change" />
+    <option name="LAST_COMMIT_MESSAGE" value="Events page change" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
