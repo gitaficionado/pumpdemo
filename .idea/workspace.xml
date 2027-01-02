@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="ECS web lab">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Moved cards around on research.html">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/research.html" beforeDir="false" afterPath="$PROJECT_DIR$/research.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -138,8 +139,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Girls Who Code addition" />
-    <MESSAGE value="Changed banner" />
     <MESSAGE value="Changes to banner on history page." />
     <MESSAGE value="Changes to contact page" />
     <MESSAGE value="Events page change" />
@@ -163,7 +162,9 @@
     <MESSAGE value="high school update." />
     <MESSAGE value="Fixed additional support links" />
     <MESSAGE value="ECS web lab" />
-    <option name="LAST_COMMIT_MESSAGE" value="ECS web lab" />
+    <MESSAGE value="Added pmatt and maat." />
+    <MESSAGE value="Moved cards around on research.html" />
+    <option name="LAST_COMMIT_MESSAGE" value="Moved cards around on research.html" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
