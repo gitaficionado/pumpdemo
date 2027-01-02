@@ -4,8 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="mobile csp link  insertion.">
-      <change beforePath="$PROJECT_DIR$/partners.html" beforeDir="false" afterPath="$PROJECT_DIR$/partners.html" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Learning partnership insertion.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -138,8 +138,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="banner change" />
-    <MESSAGE value="banner update on professional-learning.html" />
     <MESSAGE value="workshop updates" />
     <MESSAGE value="banner changes" />
     <MESSAGE value="ps baanner mod" />
@@ -163,7 +161,9 @@
     <MESSAGE value="Byrlow navigation update." />
     <MESSAGE value="Air insertion." />
     <MESSAGE value="mobile csp link  insertion." />
-    <option name="LAST_COMMIT_MESSAGE" value="mobile csp link  insertion." />
+    <MESSAGE value="DPI CS insertion." />
+    <MESSAGE value="Learning partnership insertion." />
+    <option name="LAST_COMMIT_MESSAGE" value="Learning partnership insertion." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
