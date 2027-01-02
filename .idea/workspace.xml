@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="ECEP pdf link">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/high-school.html" beforeDir="false" afterPath="$PROJECT_DIR$/high-school.html" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="high school update.">
+      <change beforePath="$PROJECT_DIR$/research.html" beforeDir="false" afterPath="$PROJECT_DIR$/research.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,7 +138,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="banner changes" />
     <MESSAGE value="ps baanner mod" />
     <MESSAGE value="event page dev" />
     <MESSAGE value="Girls Who Code addition" />
@@ -164,7 +162,8 @@
     <MESSAGE value="DPI CS insertion." />
     <MESSAGE value="Learning partnership insertion." />
     <MESSAGE value="ECEP pdf link" />
-    <option name="LAST_COMMIT_MESSAGE" value="ECEP pdf link" />
+    <MESSAGE value="high school update." />
+    <option name="LAST_COMMIT_MESSAGE" value="high school update." />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
