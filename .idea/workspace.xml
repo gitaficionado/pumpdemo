@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Moved cards around on research.html">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Added youtube interview from 2021">
       <change beforePath="$PROJECT_DIR$/brylow.html" beforeDir="false" afterPath="$PROJECT_DIR$/brylow.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -139,7 +138,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Changes to banner on history page." />
     <MESSAGE value="Changes to contact page" />
     <MESSAGE value="Events page change" />
     <MESSAGE value="Hide PD nav" />
@@ -164,7 +162,8 @@
     <MESSAGE value="ECS web lab" />
     <MESSAGE value="Added pmatt and maat." />
     <MESSAGE value="Moved cards around on research.html" />
-    <option name="LAST_COMMIT_MESSAGE" value="Moved cards around on research.html" />
+    <MESSAGE value="Added youtube interview from 2021" />
+    <option name="LAST_COMMIT_MESSAGE" value="Added youtube interview from 2021" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
