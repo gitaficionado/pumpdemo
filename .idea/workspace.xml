@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="Fixed additional support links">
+    <list default="true" id="9cb8d74a-fc24-49a9-8668-127fb8b5114a" name="Changes" comment="ECS web lab">
       <change beforePath="$PROJECT_DIR$/research.html" beforeDir="false" afterPath="$PROJECT_DIR$/research.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -138,7 +138,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="event page dev" />
     <MESSAGE value="Girls Who Code addition" />
     <MESSAGE value="Changed banner" />
     <MESSAGE value="Changes to banner on history page." />
@@ -163,7 +162,8 @@
     <MESSAGE value="ECEP pdf link" />
     <MESSAGE value="high school update." />
     <MESSAGE value="Fixed additional support links" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed additional support links" />
+    <MESSAGE value="ECS web lab" />
+    <option name="LAST_COMMIT_MESSAGE" value="ECS web lab" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
